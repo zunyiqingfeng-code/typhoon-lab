@@ -1,6 +1,6 @@
 {
  "schema_version": "1.2",
- "generated_at": "2026-12-23T23:45:33.958121+08:00",
+ "generated_at": "2026-12-24T05:18:34.968609+08:00",
  "n_storms": 670,
  "years": [
   2000,
@@ -10797,10 +10797,10 @@
    "year": 2026,
    "name_zh": "洛鞍",
    "name_en": "NOKAEN",
-   "start": "2026-01-14T08:00:00+08:00",
+   "start": "2026-01-14T00:00:00+08:00",
    "end": "2026-01-21T05:00:00+08:00",
-   "n_points": 56,
-   "n_forecasts": 239,
+   "n_points": 112,
+   "n_forecasts": 295,
    "agencies": [
     "CMA",
     "CWA",
@@ -10808,7 +10808,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 25.0,
+   "peak_wind_ms": 25.72,
    "min_pressure_hpa": 985.0
   },
   {
@@ -10816,10 +10816,10 @@
    "year": 2026,
    "name_zh": "西望洋",
    "name_en": "PENHA",
-   "start": "2026-02-04T20:00:00+08:00",
+   "start": "2026-02-04T12:00:00+08:00",
    "end": "2026-02-06T17:00:00+08:00",
-   "n_points": 16,
-   "n_forecasts": 80,
+   "n_points": 32,
+   "n_forecasts": 96,
    "agencies": [
     "CMA",
     "CWA",
@@ -10835,10 +10835,10 @@
    "year": 2026,
    "name_zh": "鹦鹉",
    "name_en": "NURI",
-   "start": "2026-03-11T02:00:00+08:00",
+   "start": "2026-03-10T18:00:00+08:00",
    "end": "2026-03-12T14:00:00+08:00",
-   "n_points": 12,
-   "n_forecasts": 48,
+   "n_points": 22,
+   "n_forecasts": 58,
    "agencies": [
     "CMA",
     "CWA",
@@ -10856,16 +10856,16 @@
    "name_en": "SINLAKU",
    "start": "2026-04-09T08:00:00+08:00",
    "end": "2026-04-20T08:00:00+08:00",
-   "n_points": 84,
-   "n_forecasts": 312,
+   "n_points": 161,
+   "n_forecasts": 385,
    "agencies": [
     "CMA",
     "CWA",
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 70.0,
-   "min_pressure_hpa": 900.0
+   "peak_wind_ms": 79.732,
+   "min_pressure_hpa": 896.0
   },
   {
    "id": "202605",
@@ -10874,8 +10874,8 @@
    "name_en": "HAGUPIT",
    "start": "2026-05-06T02:00:00+08:00",
    "end": "2026-05-11T20:00:00+08:00",
-   "n_points": 40,
-   "n_forecasts": 144,
+   "n_points": 72,
+   "n_forecasts": 176,
    "agencies": [
     "CMA",
     "CWA",
@@ -10883,7 +10883,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 20.0,
+   "peak_wind_ms": 20.576,
    "min_pressure_hpa": 995.0
   },
   {
@@ -10891,10 +10891,10 @@
    "year": 2026,
    "name_zh": "蔷薇",
    "name_en": "JANGMI",
-   "start": "2026-05-27T08:00:00+08:00",
+   "start": "2026-05-27T00:00:00+08:00",
    "end": "2026-06-04T02:00:00+08:00",
-   "n_points": 61,
-   "n_forecasts": 293,
+   "n_points": 120,
+   "n_forecasts": 351,
    "agencies": [
     "CMA",
     "CWA",
@@ -10902,7 +10902,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 35.0,
+   "peak_wind_ms": 38.58,
    "min_pressure_hpa": 970.0
   },
   {
@@ -10912,8 +10912,8 @@
    "name_en": "MEKKHALA",
    "start": "2026-06-19T02:00:00+08:00",
    "end": "2026-06-27T20:00:00+08:00",
-   "n_points": 97,
-   "n_forecasts": 460,
+   "n_points": 147,
+   "n_forecasts": 510,
    "agencies": [
     "CMA",
     "CWA",
@@ -10921,7 +10921,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 55.0,
+   "peak_wind_ms": 64.3,
    "min_pressure_hpa": 930.0
   },
   {
@@ -10931,8 +10931,8 @@
    "name_en": "HIGOS",
    "start": "2026-06-22T20:00:00+08:00",
    "end": "2026-06-27T08:00:00+08:00",
-   "n_points": 35,
-   "n_forecasts": 148,
+   "n_points": 67,
+   "n_forecasts": 180,
    "agencies": [
     "CMA",
     "CWA",
@@ -10940,7 +10940,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 23.148,
+   "peak_wind_ms": 25.72,
    "min_pressure_hpa": 989.0
   },
   {
@@ -10950,8 +10950,8 @@
    "name_en": "BAVI",
    "start": "2026-07-01T08:00:00+08:00",
    "end": "2026-07-15T02:00:00+08:00",
-   "n_points": 174,
-   "n_forecasts": 754,
+   "n_points": 246,
+   "n_forecasts": 826,
    "agencies": [
     "CMA",
     "CWA",
@@ -10959,18 +10959,18 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 62.0,
-   "min_pressure_hpa": 915.0
+   "peak_wind_ms": 79.732,
+   "min_pressure_hpa": 901.0
   },
   {
    "id": "202610",
    "year": 2026,
    "name_zh": "美莎克",
    "name_en": "MAYSAK",
-   "start": "2026-07-01T08:00:00+08:00",
+   "start": "2026-07-01T00:00:00+08:00",
    "end": "2026-07-06T17:00:00+08:00",
-   "n_points": 94,
-   "n_forecasts": 406,
+   "n_points": 116,
+   "n_forecasts": 428,
    "agencies": [
     "CMA",
     "CWA",
@@ -10986,10 +10986,10 @@
    "year": 2026,
    "name_zh": "海神",
    "name_en": "HAISHEN",
-   "start": "2026-07-13T08:00:00+08:00",
+   "start": "2026-07-13T00:00:00+08:00",
    "end": "2026-07-14T11:00:00+08:00",
-   "n_points": 10,
-   "n_forecasts": 40,
+   "n_points": 20,
+   "n_forecasts": 49,
    "agencies": [
     "CMA",
     "CWA",
@@ -11006,8 +11006,8 @@
    "name_en": "NOUL",
    "start": "2026-06-26T08:00:00+08:00",
    "end": "2026-07-27T11:00:00+08:00",
-   "n_points": 72,
-   "n_forecasts": 326,
+   "n_points": 92,
+   "n_forecasts": 345,
    "agencies": [
     "CMA",
     "CWA",
@@ -11023,10 +11023,10 @@
    "year": 2026,
    "name_zh": "白海豚",
    "name_en": "DOLPHIN",
-   "start": "2026-07-27T08:00:00+08:00",
+   "start": "2026-07-27T06:00:00+08:00",
    "end": "2026-08-11T20:00:00+08:00",
-   "n_points": 181,
-   "n_forecasts": 897,
+   "n_points": 277,
+   "n_forecasts": 993,
    "agencies": [
     "CMA",
     "CWA",
@@ -11036,7 +11036,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 65.0,
+   "peak_wind_ms": 74.588,
    "min_pressure_hpa": 910.0
   },
   {
@@ -11044,10 +11044,10 @@
    "year": 2026,
    "name_zh": "鲸鱼",
    "name_en": "KUJIRA",
-   "start": "2026-08-04T17:00:00+08:00",
+   "start": "2026-08-04T09:00:00+08:00",
    "end": "2026-08-09T14:00:00+08:00",
-   "n_points": 32,
-   "n_forecasts": 76,
+   "n_points": 46,
+   "n_forecasts": 89,
    "agencies": [
     "CMA",
     "CWA",
@@ -11067,8 +11067,8 @@
    "name_en": "CHAN-HOM",
    "start": "2026-08-03T02:00:00+08:00",
    "end": "2026-08-12T08:00:00+08:00",
-   "n_points": 65,
-   "n_forecasts": 258,
+   "n_points": 117,
+   "n_forecasts": 310,
    "agencies": [
     "CMA",
     "CWA",
@@ -11079,7 +11079,7 @@
     "SELF"
    ],
    "peak_wind_ms": 51.388888888888886,
-   "min_pressure_hpa": 990.0
+   "min_pressure_hpa": 976.0
   },
   {
    "id": "202616",
@@ -11088,8 +11088,8 @@
    "name_en": "PEILOU",
    "start": "2026-08-05T08:00:00+08:00",
    "end": "2026-08-14T02:00:00+08:00",
-   "n_points": 42,
-   "n_forecasts": 100,
+   "n_points": 65,
+   "n_forecasts": 123,
    "agencies": [
     "CMA",
     "CWA",
@@ -11105,10 +11105,10 @@
    "year": 2026,
    "name_zh": "浪卡",
    "name_en": "NANGKA",
-   "start": "2026-08-12T08:00:00+08:00",
+   "start": "2026-08-12T00:00:00+08:00",
    "end": "2026-08-16T14:00:00+08:00",
-   "n_points": 28,
-   "n_forecasts": 100,
+   "n_points": 48,
+   "n_forecasts": 120,
    "agencies": [
     "CMA",
     "CWA",
@@ -11117,8 +11117,8 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 18.0,
-   "min_pressure_hpa": 998.0
+   "peak_wind_ms": 18.003999999999998,
+   "min_pressure_hpa": 995.0
   },
   {
    "id": "202618",
@@ -11127,8 +11127,8 @@
    "name_en": "SAUDEL",
    "start": "2026-08-18T20:00:00+08:00",
    "end": "2026-09-04T00:00:00+08:00",
-   "n_points": 203,
-   "n_forecasts": 993,
+   "n_points": 284,
+   "n_forecasts": 1074,
    "agencies": [
     "CMA",
     "CWA",
@@ -11138,7 +11138,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 52.0,
+   "peak_wind_ms": 59.156,
    "min_pressure_hpa": 935.0
   },
   {
@@ -11146,10 +11146,10 @@
    "year": 2026,
    "name_zh": "紫檀",
    "name_en": "NARRA",
-   "start": "2026-08-19T17:00:00+08:00",
+   "start": "2026-08-19T09:00:00+08:00",
    "end": "2026-08-26T17:00:00+08:00",
-   "n_points": 129,
-   "n_forecasts": 596,
+   "n_points": 151,
+   "n_forecasts": 618,
    "agencies": [
     "CMA",
     "CWA",
@@ -11167,10 +11167,10 @@
    "year": 2026,
    "name_zh": "简拉维",
    "name_en": "GAENARI",
-   "start": "2026-08-22T08:00:00+08:00",
+   "start": "2026-08-22T00:00:00+08:00",
    "end": "2026-08-24T17:00:00+08:00",
-   "n_points": 45,
-   "n_forecasts": 171,
+   "n_points": 59,
+   "n_forecasts": 184,
    "agencies": [
     "CMA",
     "HKO",
@@ -11188,8 +11188,8 @@
    "name_en": "ATSANI",
    "start": "2026-08-22T20:00:00+08:00",
    "end": "2026-08-26T02:00:00+08:00",
-   "n_points": 17,
-   "n_forecasts": 37,
+   "n_points": 24,
+   "n_forecasts": 44,
    "agencies": [
     "CMA",
     "CWA",
@@ -11208,8 +11208,8 @@
    "name_en": "ETAU",
    "start": "2026-08-26T14:00:00+08:00",
    "end": "2026-08-31T08:00:00+08:00",
-   "n_points": 34,
-   "n_forecasts": 130,
+   "n_points": 63,
+   "n_forecasts": 159,
    "agencies": [
     "CMA",
     "CWA",
@@ -11218,7 +11218,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 23.0,
+   "peak_wind_ms": 23.148,
    "min_pressure_hpa": 990.0
   },
   {
@@ -11228,16 +11228,16 @@
    "name_en": "BANG-LANG",
    "start": "2026-08-26T14:00:00+08:00",
    "end": "2026-08-31T08:00:00+08:00",
-   "n_points": 31,
-   "n_forecasts": 78,
+   "n_points": 53,
+   "n_forecasts": 100,
    "agencies": [
     "CMA",
     "CWA",
     "JMA",
     "SELF"
    ],
-   "peak_wind_ms": 33.0,
-   "min_pressure_hpa": 975.0
+   "peak_wind_ms": 38.58,
+   "min_pressure_hpa": 970.0
   },
   {
    "id": "202624",
@@ -11246,8 +11246,8 @@
    "name_en": "KROVANH",
    "start": "2026-08-31T17:00:00+08:00",
    "end": "2026-09-09T20:00:00+08:00",
-   "n_points": 74,
-   "n_forecasts": 262,
+   "n_points": 122,
+   "n_forecasts": 311,
    "agencies": [
     "CMA",
     "CWA",
@@ -11259,7 +11259,7 @@
     "SELF"
    ],
    "peak_wind_ms": 23.61111111111111,
-   "min_pressure_hpa": 985.0
+   "min_pressure_hpa": 982.0
   },
   {
    "id": "202625",
@@ -11268,8 +11268,8 @@
    "name_en": "DUJUAN",
    "start": "2026-09-15T20:00:00+08:00",
    "end": "2026-09-22T20:00:00+08:00",
-   "n_points": 52,
-   "n_forecasts": 265,
+   "n_points": 98,
+   "n_forecasts": 311,
    "agencies": [
     "CMA",
     "CWA",
@@ -11279,7 +11279,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 35.0,
+   "peak_wind_ms": 36.007999999999996,
    "min_pressure_hpa": 970.0
   },
   {
@@ -11289,8 +11289,8 @@
    "name_en": "SURIGAE",
    "start": "2026-09-23T02:00:00+08:00",
    "end": "2026-10-01T14:00:00+08:00",
-   "n_points": 72,
-   "n_forecasts": 304,
+   "n_points": 120,
+   "n_forecasts": 352,
    "agencies": [
     "CMA",
     "CWA",
@@ -11301,7 +11301,7 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 58.0,
+   "peak_wind_ms": 66.872,
    "min_pressure_hpa": 925.0
   },
   {
@@ -11311,8 +11311,8 @@
    "name_en": "CHOI-WAN",
    "start": "2026-09-30T08:00:00+08:00",
    "end": "2026-10-07T14:00:00+08:00",
-   "n_points": 55,
-   "n_forecasts": 244,
+   "n_points": 106,
+   "n_forecasts": 295,
    "agencies": [
     "CMA",
     "CWA",
@@ -11321,7 +11321,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 65.0,
+   "peak_wind_ms": 69.444,
    "min_pressure_hpa": 910.0
   },
   {
@@ -11329,10 +11329,10 @@
    "year": 2026,
    "name_zh": "诺洛",
    "name_en": "NOLO",
-   "start": "2026-10-05T08:00:00+08:00",
+   "start": "2026-10-05T00:00:00+08:00",
    "end": "2026-10-11T02:00:00+08:00",
-   "n_points": 47,
-   "n_forecasts": 163,
+   "n_points": 94,
+   "n_forecasts": 210,
    "agencies": [
     "CMA",
     "CWA",
@@ -11345,12 +11345,12 @@
   {
    "id": "202629",
    "year": 2026,
-   "name_zh": "小熊",
+   "name_zh": "小熊\n",
    "name_en": "KOGUMA",
-   "start": "2026-10-05T08:00:00+08:00",
+   "start": "2026-10-05T00:00:00+08:00",
    "end": "2026-10-14T02:00:00+08:00",
-   "n_points": 70,
-   "n_forecasts": 337,
+   "n_points": 138,
+   "n_forecasts": 405,
    "agencies": [
     "CMA",
     "CWA",
@@ -11359,7 +11359,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 58.0,
+   "peak_wind_ms": 61.727999999999994,
    "min_pressure_hpa": 925.0
   },
   {
@@ -11369,8 +11369,8 @@
    "name_en": "CHAMPI",
    "start": "2026-10-14T20:00:00+08:00",
    "end": "2026-10-26T08:00:00+08:00",
-   "n_points": 150,
-   "n_forecasts": 753,
+   "n_points": 211,
+   "n_forecasts": 816,
    "agencies": [
     "CMA",
     "CWA",
@@ -11381,18 +11381,18 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 68.0,
-   "min_pressure_hpa": 900.0
+   "peak_wind_ms": 82.304,
+   "min_pressure_hpa": 895.0
   },
   {
    "id": "202631",
    "year": 2026,
    "name_zh": "烟花",
    "name_en": "IN-FA",
-   "start": "2026-10-23T20:00:00+08:00",
+   "start": "2026-10-23T18:00:00+08:00",
    "end": "2026-11-06T08:00:00+08:00",
-   "n_points": 105,
-   "n_forecasts": 519,
+   "n_points": 205,
+   "n_forecasts": 619,
    "agencies": [
     "CMA",
     "CWA",
@@ -11402,7 +11402,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 60.0,
+   "peak_wind_ms": 66.872,
    "min_pressure_hpa": 920.0
   },
   {
@@ -11412,8 +11412,8 @@
    "name_en": "CEMPAKA",
    "start": "2026-11-06T14:00:00+08:00",
    "end": "2026-11-11T20:00:00+08:00",
-   "n_points": 41,
-   "n_forecasts": 196,
+   "n_points": 74,
+   "n_forecasts": 229,
    "agencies": [
     "CMA",
     "CWA",
@@ -11424,7 +11424,7 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 45.0,
+   "peak_wind_ms": 48.867999999999995,
    "min_pressure_hpa": 950.0
   }
  ]
