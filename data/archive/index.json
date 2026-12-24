@@ -1,6 +1,6 @@
 {
  "schema_version": "1.2",
- "generated_at": "2026-12-24T05:18:34.968609+08:00",
+ "generated_at": "2026-12-24T10:31:00.690312+08:00",
  "n_storms": 670,
  "years": [
   2000,
@@ -10808,7 +10808,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 25.72,
+   "peak_wind_ms": 25.0,
    "min_pressure_hpa": 985.0
   },
   {
@@ -10864,8 +10864,8 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 79.732,
-   "min_pressure_hpa": 896.0
+   "peak_wind_ms": 70.0,
+   "min_pressure_hpa": 900.0
   },
   {
    "id": "202605",
@@ -10883,7 +10883,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 20.576,
+   "peak_wind_ms": 20.0,
    "min_pressure_hpa": 995.0
   },
   {
@@ -10902,7 +10902,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 38.58,
+   "peak_wind_ms": 35.0,
    "min_pressure_hpa": 970.0
   },
   {
@@ -10921,7 +10921,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 64.3,
+   "peak_wind_ms": 55.0,
    "min_pressure_hpa": 930.0
   },
   {
@@ -10940,7 +10940,7 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 25.72,
+   "peak_wind_ms": 23.148,
    "min_pressure_hpa": 989.0
   },
   {
@@ -10959,8 +10959,8 @@
     "JMA",
     "JTWC"
    ],
-   "peak_wind_ms": 79.732,
-   "min_pressure_hpa": 901.0
+   "peak_wind_ms": 62.0,
+   "min_pressure_hpa": 915.0
   },
   {
    "id": "202610",
@@ -11036,7 +11036,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 74.588,
+   "peak_wind_ms": 65.0,
    "min_pressure_hpa": 910.0
   },
   {
@@ -11079,7 +11079,7 @@
     "SELF"
    ],
    "peak_wind_ms": 51.388888888888886,
-   "min_pressure_hpa": 976.0
+   "min_pressure_hpa": 990.0
   },
   {
    "id": "202616",
@@ -11117,8 +11117,8 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 18.003999999999998,
-   "min_pressure_hpa": 995.0
+   "peak_wind_ms": 18.0,
+   "min_pressure_hpa": 998.0
   },
   {
    "id": "202618",
@@ -11138,7 +11138,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 59.156,
+   "peak_wind_ms": 52.0,
    "min_pressure_hpa": 935.0
   },
   {
@@ -11218,7 +11218,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 23.148,
+   "peak_wind_ms": 23.0,
    "min_pressure_hpa": 990.0
   },
   {
@@ -11236,8 +11236,8 @@
     "JMA",
     "SELF"
    ],
-   "peak_wind_ms": 38.58,
-   "min_pressure_hpa": 970.0
+   "peak_wind_ms": 33.0,
+   "min_pressure_hpa": 975.0
   },
   {
    "id": "202624",
@@ -11259,7 +11259,7 @@
     "SELF"
    ],
    "peak_wind_ms": 23.61111111111111,
-   "min_pressure_hpa": 982.0
+   "min_pressure_hpa": 985.0
   },
   {
    "id": "202625",
@@ -11279,7 +11279,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 36.007999999999996,
+   "peak_wind_ms": 35.0,
    "min_pressure_hpa": 970.0
   },
   {
@@ -11301,7 +11301,7 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 66.872,
+   "peak_wind_ms": 58.0,
    "min_pressure_hpa": 925.0
   },
   {
@@ -11321,7 +11321,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 69.444,
+   "peak_wind_ms": 65.0,
    "min_pressure_hpa": 910.0
   },
   {
@@ -11345,7 +11345,7 @@
   {
    "id": "202629",
    "year": 2026,
-   "name_zh": "小熊\n",
+   "name_zh": "小熊",
    "name_en": "KOGUMA",
    "start": "2026-10-05T00:00:00+08:00",
    "end": "2026-10-14T02:00:00+08:00",
@@ -11359,7 +11359,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 61.727999999999994,
+   "peak_wind_ms": 58.0,
    "min_pressure_hpa": 925.0
   },
   {
@@ -11381,8 +11381,8 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 82.304,
-   "min_pressure_hpa": 895.0
+   "peak_wind_ms": 68.0,
+   "min_pressure_hpa": 900.0
   },
   {
    "id": "202631",
@@ -11402,7 +11402,7 @@
     "KMA",
     "SELF"
    ],
-   "peak_wind_ms": 66.872,
+   "peak_wind_ms": 60.0,
    "min_pressure_hpa": 920.0
   },
   {
@@ -11424,7 +11424,7 @@
     "PAGASA",
     "SELF"
    ],
-   "peak_wind_ms": 48.867999999999995,
+   "peak_wind_ms": 45.0,
    "min_pressure_hpa": 950.0
   }
  ]
