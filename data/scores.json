@@ -1,8 +1,8 @@
 {
  "schema_version": "1.1",
- "generated_at": "2026-12-26T02:56:51.611Z",
+ "generated_at": "2026-12-26T09:48:27.232Z",
  "n_storms": 479,
- "n_points": 417324,
+ "n_points": 417333,
  "years": [
   "2000",
   "2001",
@@ -53,290 +53,290 @@
  ],
  "overall": {
   "CMA": {
-   "n": 122117,
-   "posMean": 110.8,
-   "windMean": 4.3,
-   "presMean": 7.8,
+   "n": 122126,
+   "posMean": 112.5,
+   "windMean": 4.4,
+   "presMean": 7.9,
    "byLead": {
     "12": {
-     "n": 37952,
-     "posMean": 49.7
+     "n": 37958,
+     "posMean": 52.7
     },
     "24": {
      "n": 21753,
-     "posMean": 78
+     "posMean": 79.3
     },
     "36": {
      "n": 15529,
-     "posMean": 95.7
+     "posMean": 97
     },
     "48": {
      "n": 15111,
-     "posMean": 130.4
+     "posMean": 131.4
     },
     "72": {
-     "n": 10262,
-     "posMean": 196.4
+     "n": 10265,
+     "posMean": 196.1
     },
     "96": {
      "n": 6316,
-     "posMean": 258.5
+     "posMean": 259.3
     },
     "120": {
      "n": 4042,
-     "posMean": 335.7
+     "posMean": 338.9
     }
    }
   },
   "CWA": {
    "n": 100720,
-   "posMean": 106.4,
-   "windMean": 4.5,
-   "presMean": 8.9,
+   "posMean": 109,
+   "windMean": 4.7,
+   "presMean": 9.3,
    "byLead": {
     "12": {
      "n": 30315,
-     "posMean": 49.5
+     "posMean": 52.9
     },
     "24": {
      "n": 19778,
-     "posMean": 75.9
+     "posMean": 77.9
     },
     "36": {
      "n": 13645,
-     "posMean": 98
+     "posMean": 100.4
     },
     "48": {
      "n": 13546,
-     "posMean": 130.6
+     "posMean": 132.3
     },
     "72": {
      "n": 9152,
-     "posMean": 197.6
+     "posMean": 198.6
     },
     "96": {
      "n": 5397,
-     "posMean": 259.2
+     "posMean": 260.5
     },
     "120": {
      "n": 3367,
-     "posMean": 351.4
+     "posMean": 353.4
     }
    }
   },
   "HKO": {
    "n": 42051,
-   "posMean": 130.4,
-   "windMean": 5.5,
+   "posMean": 132.4,
+   "windMean": 5.6,
    "presMean": null,
    "byLead": {
     "12": {
      "n": 2021,
-     "posMean": 84.8
+     "posMean": 85.1
     },
     "24": {
      "n": 15827,
-     "posMean": 72.8
+     "posMean": 75.2
     },
     "36": {
      "n": 1452,
-     "posMean": 139
+     "posMean": 138.9
     },
     "48": {
      "n": 10452,
-     "posMean": 120.9
+     "posMean": 122.9
     },
     "72": {
      "n": 6928,
-     "posMean": 186.9
+     "posMean": 188.3
     },
     "96": {
      "n": 2913,
-     "posMean": 237.1
+     "posMean": 239.5
     },
     "120": {
      "n": 1696,
-     "posMean": 318.4
+     "posMean": 321.2
     }
    }
   },
   "JMA": {
    "n": 68068,
-   "posMean": 112.8,
-   "windMean": 5,
+   "posMean": 116.3,
+   "windMean": 5.1,
    "presMean": 9.4,
    "byLead": {
     "12": {
      "n": 16956,
-     "posMean": 46.4
+     "posMean": 52.1
     },
     "24": {
      "n": 20664,
-     "posMean": 74.5
+     "posMean": 77.3
     },
     "36": {
      "n": 136,
-     "posMean": 119.4
+     "posMean": 123
     },
     "48": {
      "n": 13472,
-     "posMean": 128.2
+     "posMean": 130.2
     },
     "72": {
      "n": 8973,
-     "posMean": 195
+     "posMean": 196.6
     },
     "96": {
      "n": 3806,
-     "posMean": 250.8
+     "posMean": 253.6
     },
     "120": {
      "n": 2460,
-     "posMean": 340.8
+     "posMean": 343.9
     }
    }
   },
   "JTWC": {
    "n": 73124,
-   "posMean": 116,
-   "windMean": 5.6,
+   "posMean": 118.3,
+   "windMean": 5.5,
    "presMean": 8.8,
    "byLead": {
     "12": {
      "n": 15969,
-     "posMean": 52.5
+     "posMean": 55.4
     },
     "24": {
      "n": 16466,
-     "posMean": 73.8
+     "posMean": 76.1
     },
     "36": {
      "n": 11755,
-     "posMean": 91.9
+     "posMean": 94.2
     },
     "48": {
      "n": 11511,
-     "posMean": 122.7
+     "posMean": 124.3
     },
     "72": {
      "n": 7863,
-     "posMean": 187.3
+     "posMean": 188.2
     },
     "96": {
      "n": 5118,
-     "posMean": 253.5
+     "posMean": 255.2
     },
     "120": {
      "n": 2904,
-     "posMean": 335.5
+     "posMean": 338.5
     }
    }
   },
   "KMA": {
    "n": 1452,
-   "posMean": 123,
-   "windMean": 5.3,
-   "presMean": 8.5,
+   "posMean": 132,
+   "windMean": 7.4,
+   "presMean": 10.3,
    "byLead": {
     "12": {
      "n": 272,
-     "posMean": 46.4
+     "posMean": 51.7
     },
     "24": {
      "n": 249,
-     "posMean": 61.5
+     "posMean": 69.2
     },
     "36": {
      "n": 234,
-     "posMean": 85.5
+     "posMean": 92.7
     },
     "48": {
      "n": 222,
-     "posMean": 105.4
+     "posMean": 111.9
     },
     "72": {
      "n": 191,
-     "posMean": 157.7
+     "posMean": 168
     },
     "96": {
      "n": 154,
-     "posMean": 228.8
+     "posMean": 243.3
     },
     "120": {
      "n": 123,
-     "posMean": 338.7
+     "posMean": 358.1
     }
    }
   },
   "PAGASA": {
    "n": 155,
-   "posMean": 73.9,
-   "windMean": 3.6,
+   "posMean": 105.9,
+   "windMean": 6,
    "presMean": null,
    "byLead": {
     "12": {
      "n": 42,
-     "posMean": 43.1
+     "posMean": 64.9
     },
     "24": {
      "n": 33,
-     "posMean": 45.7
+     "posMean": 90.4
     },
     "36": {
      "n": 26,
-     "posMean": 67
+     "posMean": 114.8
     },
     "48": {
      "n": 20,
-     "posMean": 96.2
+     "posMean": 145.2
     },
     "72": {
      "n": 10,
-     "posMean": 135.2
+     "posMean": 134.2
     },
     "96": {
      "n": 6,
-     "posMean": 171.1
+     "posMean": 165.5
     },
     "120": {
      "n": 1,
-     "posMean": 97.2
+     "posMean": 77
     }
    }
   },
   "SELF": {
    "n": 9637,
-   "posMean": 704.1,
-   "windMean": 9.5,
+   "posMean": 712.3,
+   "windMean": 10.5,
    "presMean": null,
    "byLead": {
     "12": {
      "n": 2192,
-     "posMean": 163.2
+     "posMean": 175.4
     },
     "24": {
      "n": 1314,
-     "posMean": 372.1
+     "posMean": 381.3
     },
     "36": {
      "n": 1191,
-     "posMean": 556.3
+     "posMean": 564.2
     },
     "48": {
      "n": 1061,
-     "posMean": 732.6
+     "posMean": 740.4
     },
     "72": {
      "n": 1293,
-     "posMean": 1001.9
+     "posMean": 1006.1
     },
     "96": {
      "n": 962,
-     "posMean": 1283.7
+     "posMean": 1289.4
     },
     "120": {
      "n": 489,
-     "posMean": 1495.8
+     "posMean": 1506.7
     }
    }
   }
@@ -952,51 +952,51 @@
   },
   "2026": {
    "CMA": {
-    "n": 19639,
-    "posMean": 113.3,
-    "pos72Mean": 163.4,
-    "n72": 1886
+    "n": 19648,
+    "posMean": 123.4,
+    "pos72Mean": 161.5,
+    "n72": 1889
    },
    "CWA": {
     "n": 11931,
-    "posMean": 81.8,
-    "pos72Mean": 135.7,
+    "posMean": 104.1,
+    "pos72Mean": 145.6,
     "n72": 966
    },
    "HKO": {
     "n": 3063,
-    "posMean": 109,
-    "pos72Mean": 144.8,
+    "posMean": 135.9,
+    "pos72Mean": 164.1,
     "n72": 500
    },
    "JMA": {
     "n": 7983,
-    "posMean": 104.8,
-    "pos72Mean": 154.1,
+    "posMean": 134.6,
+    "pos72Mean": 168.9,
     "n72": 978
    },
    "JTWC": {
     "n": 8459,
-    "posMean": 94.7,
-    "pos72Mean": 123.2,
+    "posMean": 114.5,
+    "pos72Mean": 132.3,
     "n72": 825
    },
    "KMA": {
     "n": 1419,
-    "posMean": 124.5,
-    "pos72Mean": 157.7,
+    "posMean": 133.8,
+    "pos72Mean": 168,
     "n72": 191
    },
    "PAGASA": {
     "n": 155,
-    "posMean": 73.9,
-    "pos72Mean": 135.2,
+    "posMean": 105.9,
+    "pos72Mean": 134.2,
     "n72": 10
    },
    "SELF": {
     "n": 9637,
-    "posMean": 704.1,
-    "pos72Mean": 1001.9,
+    "posMean": 712.3,
+    "pos72Mean": 1006.1,
     "n72": 1293
    }
   }
